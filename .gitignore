@@ -1,0 +1,5 @@
+.venv/
+.airflow/
+__pycache__/
+data/raw.json
+data/candidate.json
